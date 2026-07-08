@@ -1,0 +1,18 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Godot-specific exports
+/build/
+/export/
+*.translation
+
+# Imported assets cache (regenerated on open)
+.import/
+
+# Mono/C# (unused here, but safe to keep)
+.mono/
+data_*/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db

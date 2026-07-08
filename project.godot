@@ -1,0 +1,24 @@
+; Engine configuration file.
+; Godot 4.7 — "godot-learner" teaching project.
+; This file is normally written by the editor, but it's just text (INI-style).
+
+config_version=5
+
+[application]
+
+config/name="Godot Learner"
+config/description="A teaching project: small, self-contained GDScript lessons you can run one at a time."
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=600
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
